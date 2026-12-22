@@ -1,109 +1,81 @@
-# CourseApp - Modern Learning Platform
+<div align="right">
 
-## Project Overview
+**English** · [Bahasa Indonesia](README.id.md)
 
-CourseApp is a modern, cross-platform learning application built with Flutter that provides an intuitive and engaging interface for accessing educational content. The application features a clean, responsive design with smooth animations and a user-friendly experience across multiple platforms including iOS, Android, web, and desktop.
+</div>
 
-## Problem Statement
+# Kursusin: online course app
 
-In today's digital learning environment, there's a need for a unified, cross-platform solution that delivers educational content in an accessible and engaging manner. Traditional learning platforms often lack modern UI/UX features and cross-platform compatibility, making it difficult for users to access content seamlessly across different devices.
+[![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)](#tech-stack)
+[![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)](#tech-stack)
 
-## Target Users / Use Cases
+Kursusin is an online course interface. The home page greets the learner, shows categories and popular courses in a grid, and a course page lists the lessons, such as an introduction to design thinking.
 
-- Students seeking accessible learning materials
-- Educational institutions looking to distribute content
-- Self-learners who prefer a modern, intuitive interface
-- Educators wanting to share course materials
-- Mobile-first users who need cross-platform access
+**Product form:** a mobile app for Android and iOS. It is a UI study with sample courses.
 
-## Tech Stack
+## Table of contents
 
-- Flutter (Cross-platform UI framework)
-- Dart (Programming language)
-- Google Fonts (Typography)
-- Flutter Staggered Grid View (Layout)
-- Animate_do (Animations)
+- [Background](#background)
+- [Features](#features)
+- [Architecture](#architecture)
+- [Tech stack](#tech-stack)
+- [Testing](#testing)
+- [Status](#status)
+- [Getting started](#getting-started)
+- [Author](#author)
 
-## Methodology / Workflow
+## Background
 
-The project follows a structured development approach:
+This project practises a staggered course grid and a lesson list with entrance animations from animate_do.
 
-1. UI/UX Design Implementation
-2. Cross-platform Development
-3. Responsive Layout Design
-4. Animation Integration
-5. Asset Management
-6. Testing and Optimization
+## Features
 
-## Project Structure
+**Learning**
+- Home with greeting, search and categories.
+- Staggered grid of courses.
+- Course detail with lesson list and course content.
 
-```
-lib/
-├── const/         # Constants and configuration
-├── model/         # Data models
-├── view/          # UI components and screens
-├── home.dart      # Main home screen
-└── main.dart      # Application entry point
+## Architecture
+
+```mermaid
+flowchart LR
+    U["User"] --> S["Flutter screens"]
+    S --> W["Shared widgets and theme"]
+    S --> D["Sample data in Dart<br/>no back end"]
 ```
 
-## Key Features
+## Tech stack
 
-- Cross-platform compatibility (iOS, Android, Web, Desktop)
-- Modern, responsive UI design
-- Smooth animations and transitions
-- Custom typography with Google Fonts
-- Staggered grid layout for content display
-- SVG icon support
-- Asset management system
+| Layer | Technology |
+| --- | --- |
+| Language and framework | Flutter, Dart (SDK `^3.8.0`) |
+| Interface | flutter_svg, Google Fonts, flutter_staggered_grid_view |
+| Animation | animate_do |
 
-## Data Source & Preprocessing
+## Testing
 
-The application uses local assets for icons and images, organized in the following structure:
+No project tests yet. The only test is the counter test that `flutter create` generates, and it does not match this app.
 
-- `assets/icons/` - SVG and icon assets
-- `assets/images/` - Image assets for the application
+## Status
 
-## Challenges & Solutions
+A UI slicing project for practice and portfolio. Screens run on static sample data: there is no back end, real sign-in or payment, and the code is not production ready.
 
-1. **Cross-platform Consistency**
-   - Solution: Implemented responsive design patterns and platform-specific adaptations
-2. **Performance Optimization**
-   - Solution: Efficient asset management and optimized animations
-3. **UI/UX Implementation**
-   - Solution: Utilized Flutter's material design and custom animations
+## Getting started
 
-## Installation & Setup Guide
+### Requirements
 
-1. Ensure you have Flutter SDK installed (version >=3.1.5)
-2. Clone the repository
-3. Install dependencies:
-   ```bash
-   flutter pub get
-   ```
-4. Run the application:
-   ```bash
-   flutter run
-   ```
+- Flutter 3.32 or a later 3.x release (Dart SDK `^3.8.0`)
 
-## Future Improvements
+### Run
 
-- Integration with backend services
-- User authentication system
-- Content management system
-- Offline mode support
-- Analytics and tracking features
-- Social sharing capabilities
+```bash
+git clone https://github.com/Rizky28eka/kursusin.git
+cd kursusin
+flutter pub get
+flutter run
+```
 
-## Lessons Learned
+## Author
 
-- Importance of cross-platform compatibility
-- Effective use of Flutter's widget system
-- Best practices for asset management
-- Animation optimization techniques
-- Responsive design implementation
-
-## Credits / Acknowledgments
-
-- Flutter team for the amazing framework
-- Google Fonts for typography
-- Flutter community for various packages and support
+**Rizky Eka Haryadi**  
+[GitHub](https://github.com/Rizky28eka) · [LinkedIn](https://www.linkedin.com/in/rizky28eka/) · [Portfolio](https://heyeka.io)
